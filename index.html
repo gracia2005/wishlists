@@ -1,313 +1,166 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ma Wishlist - 21 ans</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            padding: 20px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-
-        .intro-section {
-            background: rgba(255,255,255,0.15);
-            backdrop-filter: blur(10px);
-            padding: 30px;
-            border-radius: 25px;
-            color: white;
-            margin-bottom: 30px;
-            text-align: center;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
-        }
-
-        .intro-title {
-            font-size: 1.9em;
-            font-weight: bold;
-            margin-bottom: 15px;
-            letter-spacing: 1px;
-        }
-
-        .intro-text {
-            font-size: 1.2em;
-            margin: 10px 0;
-            line-height: 1.5;
-        }
-
-        .intro-signature {
-            margin-top: 20px;
-            font-style: italic;
-            font-size: 1.2em;
-        }
-
-        .header {
-            background: white;
-            border-radius: 20px;
-            padding: 40px;
-            text-align: center;
-            margin-bottom: 30px;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-        }
-
-        .header h1 {
-            font-size: 2.5em;
-            color: #667eea;
-            margin-bottom: 10px;
-        }
-
-        .header .subtitle {
-            font-size: 1.3em;
-            color: #764ba2;
-            font-weight: bold;
-            margin-bottom: 20px;
-        }
-
-        .essential {
-            background: white;
-            color: #333;
-            padding: 30px;
-            border-radius: 20px;
-            margin-bottom: 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.25);
-        }
-
-        .essential-item {
-            font-size: 1.2em;
-            margin: 15px 0;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        .note {
-            background: #fff3cd;
-            padding: 15px;
-            border-radius: 15px;
-            margin-top: 20px;
-            font-style: italic;
-            color: #856404;
-            border-left: 4px solid #ffc107;
-        }
-
-        .section {
-            background: white;
-            border-radius: 20px;
-            padding: 30px;
-            margin-bottom: 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-        }
-
-        .section-title {
-            font-size: 1.8em;
-            color: #667eea;
-            margin-bottom: 20px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            border-bottom: 3px solid #667eea;
-            padding-bottom: 10px;
-        }
-
-        .color-note {
-            background: linear-gradient(135deg, #2e7d32 0%, #8d6e63 100%);
-            color: white;
-            padding: 15px;
-            border-radius: 10px;
-            margin-bottom: 20px;
-            text-align: center;
-            font-weight: bold;
-        }
-
-        .item {
-            padding: 15px;
-            margin: 10px 0;
-            background: #f8f9fa;
-            border-radius: 10px;
-            border-left: 4px solid #764ba2;
-            transition: all 0.3s;
-        }
-
-        .item:hover {
-            transform: translateX(10px);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            background: #e9ecef;
-        }
-
-        .item-text {
-            font-size: 1.1em;
-            color: #333;
-        }
-
-        .item-detail {
-            font-size: 0.9em;
-            color: #666;
-            font-style: italic;
-            margin-top: 5px;
-        }
-
-        .footer {
-            background: white;
-            border-radius: 20px;
-            padding: 30px;
-            text-align: center;
-            margin-top: 30px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-        }
-
-        .footer h3 {
-            color: #2e7d32;
-            font-size: 1.8em;
-            margin-bottom: 10px;
-        }
-
-        .footer p {
-            color: #666;
-            font-style: italic;
-        }
-
-        @media (max-width: 768px) {
-            .header h1 {
-                font-size: 1.8em;
-            }
-            
-            .section-title {
-                font-size: 1.4em;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kirsty WISHLIST</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;1,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fond:#03120b; --vert:#0c3a1f; --vert-clair:#1f6a3d;
+  --argent:#dfe5e1; --argent-doux:#9fb0a6;
+  --display:"Bodoni Moda","Didot",serif; --texte:"DM Sans",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{background:var(--fond);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 0%,#0c3a1f 0%,var(--fond) 60%)}
+body{color:var(--argent);font-family:var(--texte);line-height:1.5;min-height:100vh;min-height:100dvh;overflow-x:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.hero{text-align:center;padding:3.5rem 1rem 1.5rem}
+h1{font-family:var(--display);font-weight:500;font-size:clamp(1.6rem,5vw,2.6rem);letter-spacing:.32em;padding-left:.32em;text-wrap:balance}
+.argent{background:linear-gradient(100deg,#8e9c95 20%,#fff 45%,#8e9c95 70%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:brille 5s linear infinite}
+@keyframes brille{to{background-position:-250% 0}}
+.compte{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(4.5rem,22vw,10rem);line-height:1.05;margin-top:.5rem}
+.date{color:var(--argent-doux);letter-spacing:.1em}
+.bloc{max-width:40rem;margin:1.5rem auto 4rem;padding:1.5rem 1.5rem 1.75rem;background:linear-gradient(160deg,var(--vert),#071f12);border:1px solid rgba(223,229,225,.3);border-radius:1.25rem;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.bloc-tete{display:flex;justify-content:flex-end;align-items:center;gap:.75rem}
+.resultat{font-family:var(--display);font-style:italic;color:#fff;text-align:right}
+button.hasard.roule{animation:rouler .7s ease-out}
+@keyframes rouler{to{transform:rotate(540deg)}}
+.intro{text-align:center;font-family:var(--display);font-style:italic;font-size:1.1rem;line-height:1.7;max-width:34rem;margin:0 auto 3rem;padding-bottom:2rem;border-bottom:1px solid rgba(223,229,225,.2)}
+.intro p+p{margin-top:.75rem}
+.intro p:first-child{font-size:1.35rem}
+button.hasard{font:inherit;font-size:1.25rem;line-height:1;background:var(--vert-clair);border:0;border-radius:50%;width:2.6rem;height:2.6rem;cursor:pointer;transition:transform .2s}
+button.hasard:hover{transform:rotate(25deg) scale(1.12)}
+button.hasard:focus-visible{outline:3px solid #fff;outline-offset:2px}
+ul{list-style:none;padding:0}
+li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.8rem .75rem;border-top:1px solid rgba(223,229,225,.15);border-radius:.5rem;
+  opacity:0;transform:translateX(-16px);transition:opacity .5s,transform .5s,background .25s}
+li.vu{opacity:1;transform:none}
+li:hover{background:rgba(31,106,61,.45);transform:translateX(6px)}
+.nom{font-family:var(--display);font-size:1.2rem}
+.note{font-size:.9rem;color:var(--argent-doux);overflow-wrap:anywhere}
+.cat{font-size:.85rem;color:var(--argent-doux);text-align:right;white-space:nowrap}
+li.choisi{background:#fff;color:var(--fond);animation:pulse .6s 3}
+li.choisi .cat,li.choisi .note{color:#2a4a38}
+@keyframes pulse{50%{transform:scale(1.03)}}
+.merci{max-width:34rem;margin:0 auto;padding:0 1.5rem 3.5rem;text-align:center;font-family:var(--display);font-style:italic;font-size:1.1rem;line-height:1.7;color:var(--argent)}
+.merci span{display:block;margin-top:.5rem;font-size:1.4rem}
+@media (hover:none){li:hover{background:none;transform:none}}
+@media (max-width:600px){
+  .hero{padding:2.25rem 1rem 1rem}
+  h1{letter-spacing:.14em;padding-left:.14em;font-size:clamp(1.35rem,6.4vw,1.9rem)}
+  .compte{font-size:clamp(4rem,26vw,6.5rem)}
+  .date{letter-spacing:.06em;font-size:.95rem}
+  .bloc{margin:1rem .75rem 2rem;padding:1rem 1rem 1.25rem;border-radius:1rem}
+  button.hasard{width:2.9rem;height:2.9rem;font-size:1.35rem}
+  .intro{font-size:1rem;line-height:1.65;margin-bottom:2.25rem;padding-bottom:1.5rem}
+  .intro p:first-child{font-size:1.2rem}
+  li{padding:.9rem .35rem;flex-direction:column;gap:.15rem}
+  .nom{font-size:1.1rem}
+  .note{font-size:.88rem}
+  .cat{text-align:left}
+  .merci{padding:0 1.25rem 2.5rem;font-size:1rem}
+  .merci span{font-size:1.25rem}
+}
+@media (max-width:360px){h1{letter-spacing:.08em}.intro{font-size:.95rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}li{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-    <div class="container">
-        <!-- Intro Section Styled -->
-        <div class="intro-section">
-            <h2 class="intro-title">🎀 A gentle whisper of who I am... 🎀</h2>
-            <p class="intro-text">Just me, my rosy thoughts, and the little treasures my heart desires.</p>
-            <p class="intro-text">I have gathered here all the things that inspire me, comfort me, and reflect the young woman I am becoming.</p>
-            <p class="intro-text">Every wish, every detail, is a small piece of my universe... delicate, refined, and perhaps a little royal.</p>
-            <p class="intro-signature">Thus, my wishlist is ready<br>And with a touch of graceful elegance, I invite you to discover it. 💋</p>
-        </div>
-        <div class="header">
-            <h1>🅼🆈 🆆🅸🆂🅷🅻🅸🆂🆃 </h1>
-            <p style="font-size: 1.3em; color: #764ba2; font-weight: bold;">𝕜𝕚𝕣𝕤𝕥𝕪 𝟚𝟙'𝕤 𝕓𝕚𝕣𝕥𝕙𝕕𝕒𝕪 !!!</p>
-        </div>
+<header class="hero">
+  <h1 class="argent">KIRSTY ⭑ WISHLIST</h1>
+  <div class="compte argent" id="compte" aria-live="polite">J - …</div>
+  <p class="date">07 mars · mes 22 ans</p>
+</header>
 
-        <div class="essential">
-            <h2 style="margin-bottom: 20px; font-size: 1.8em;">L'ESSENTIEL</h2>
-            <div class="essential-item">Vos prières 🤲🏾</div>
-            <div class="essential-item">Un bouquet de roses </div>
-            
-            <div class="note">
-                <strong>NB:</strong> Maman va prier pour moi ne vous inquiétez pas 😔
-            </div>
-        </div>
+<section class="bloc" aria-label="Ma wishlist">
+  <div class="bloc-tete">
+    <span class="resultat" id="resultat" aria-live="polite"></span>
+    <button type="button" class="hasard" id="hasard" aria-label="Surprends-moi : mettre un souhait au hasard en avant">🎲</button>
+  </div>
+  <div class="intro">
+    <p>𐙚 A little glimpse into my world... 𐙚</p>
+    <p>A collection of little dreams, thoughtful desires, and beautiful things that make my heart smile.</p>
+    <p>Some are things I’ve admired, some are little treasures I’ve been dreaming of, and others simply reflect the woman I’m growing into.</p>
+    <p>Every detail carries a little piece of me, my taste, my softness, my dreams, and the beauty I find in the little things.</p>
+    <p>So, here is my little wishlist...</p>
+    <p>Curated with love, a touch of whimsy, and a sprinkle of royal charm. ♡</p>
+  </div>
+  <ul id="liste"></ul>
+</section>
 
-        <div class="section">
-            <div class="section-title">SPIRITUALITÉ & CULTURE</div>
-            <div class="item">
-                <div class="item-text"> Une boxe chrétienne</div>
-                <div class="item-detail">DM pour plus d'informations</div>
-            </div>
-            <div class="item">
-                <div class="item-text">AYRA STARR !!!</div>
-                <div class="item-detail">c'est mon artiste du moment </div>
+<p class="merci">Thank you for taking the time to discover my little world. Your thoughts, big or small, mean the world to me.
+  <span>♡</span></p>
 
-            </div>
-        </div>
+<script>
+// ✏️ MODIFIE TA LISTE ICI : une seule liste, avec la catégorie en petit à droite.
+var WISHLIST = [
+  { nom: "Parfum de niche", note: "Erba Pura de Xerjoff / Roses Vanille de Mancera " },
+  { nom: "Une gamme de soin visage", note: " Anua, Medicube, The Ordinary" },
+  { nom: "Makeup Kit", note: "base, les pinceaux, fond de teint, anti cerne, blush, mascara, lip combo, les palettes, fixateur " },
+  { nom: "Des robes", note: "boubou dior / sundresses / abaya" },
+  { nom: "Ensemble confortable", note: " Sport(Shadefit,lululemon), Lin, Pyjama, Kimono" },
+  { nom: "Chaussures", note: "Pointure 39,40" },
+  { nom: "Accessoires", note: "lunette de soleil, portefeuille, jewellery, montres, ceintures, sacs " },
+  { nom: "Expériences & Adventures", note: "Escape game, Spa day, Shooting, Brunch day " },
+  { nom: "Cadeau au choix", note: "Whatever You Like!" }
+];
 
-        <div class="section">
-            <div class="section-title">MODE & VÊTEMENTS</div>
-            <div class="color-note">
-                Privilégier les couleurs : VERT (tous les tons) et MARRON
-            </div>
-            <div class="item">
-                <div class="item-text">Jersey + Top de chez Ayooben</div>
-            </div>
-            <div class="item">
-                <div class="item-text">Une tenue de chez Shade Fit</div>
-            </div>
-            <div class="item">
-                <div class="item-text">Abaya de chez ZAYASHOP</div>
-            </div>
-            <div class="item">
-                <div class="item-text">Un pyjama de chez Kamou Collection</div>
-            </div>
-            <div class="item">
-                <div class="item-text">3 Kimono et des tops avec manches</div>
-            </div>
-            <div class="item">
-                <div class="item-text">Une tenue dans une boutique de mon choix </div>
-            </div>
-        </div>
+// Compte à rebours animé jusqu’au 7 mars
+function jours(){
+  var n = new Date(), c = new Date(n.getFullYear(), 2, 7), a = new Date(n.getFullYear(), n.getMonth(), n.getDate());
+  if (a > c) c = new Date(n.getFullYear() + 1, 2, 7);
+  return Math.round((c - a) / 86400000);
+}
+var cible = jours(), el = document.getElementById("compte");
+if (cible === 0) el.textContent = "C’est aujourd’hui !";
+else {
+  var debut = null;
+  (function pas(t){
+    debut = debut || t;
+    var p = Math.min((t - debut) / 1400, 1);
+    el.textContent = "J - " + Math.round(cible * (1 - Math.pow(1 - p, 3)));
+    if (p < 1) requestAnimationFrame(pas);
+  })(performance.now());
+}
 
-        <div class="section">
-            <div class="section-title">ACCESSOIRES</div>
-            <div class="item">
-                <div class="item-text">Sac de marque</div>
-            </div>
-            <div class="item">
-                <div class="item-text">03 paires de lunettes</div>
-                <div class="item-detail">lunettes chromé</div>
+// Liste unique
+var ul = document.getElementById("liste"), lignes = [];
+var io = new IntersectionObserver(function(es){
+  es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("vu"); io.unobserve(e.target); } });
+}, { threshold: .2 });
+WISHLIST.forEach(function(it, i){
+  var li = document.createElement("li");
+  li.style.transitionDelay = (i % 6) * 60 + "ms";
+  li.innerHTML = '<div><div class="nom"></div><div class="note"></div></div>';
+  li.querySelector(".nom").textContent = it.nom;
+  li.querySelector(".note").textContent = it.note || "";
+  if (it.cat){
+    var c = document.createElement("span");
+    c.className = "cat";
+    c.textContent = it.cat;
+    li.appendChild(c);
+  }
+  ul.appendChild(li); io.observe(li); lignes.push(li);
+});
 
-            </div>
-            <div class="item">
-                <div class="item-text">Ensemble bracelet + collier + boucles d'oreilles</div>
-                <div class="item-detail">VIRE/ OCEAN CRYSTALS</div>
-            </div>
-        </div>
-
-        <div class="section">
-            <div class="section-title"> BEAUTÉ & BIEN-ÊTRE</div>
-            <div class="item">
-                <div class="item-text">Séance de head spa</div>
-            </div>
-            <div class="item">
-                <div class="item-text">Spa day</div>
-            </div>
-            <div class="item">
-                <div class="item-text">Skin care corps & visage</div>
-                <div class="item-detail">la meme gamme</div>
-            </div>
-        </div>
-
-        <div class="section">
-                <div class="section-title"> GADGETS</div>
-                <div class="item">
-                    <div class="item-text">Osmo Camera</div>
-                </div>
-                <div class="item">
-                    <div class="item-text"> une tablette (IPAD!!)</div>
-                </div>
-                <div class="item">
-                    <div class="item-text">Trépied rotatif 360°</div>
-                </div>
-        
-        </div>
-        <div class="section">
-            <div class="section-title"> BONUS</div>
-            <div class="item">
-                <div class="item-text"> Autres cadeaux attentionnés </div>
-            </div>
-        </div>
-    </div>
-        
-
-        <div class="footer">
-            <h3> Merci d'avance pour vos attentions ! </h3>
-            <p>Pour toute question ou précision, n'hésitez pas à me contacter en DM 💋 </p>
-        </div>
-    </div>
+// Dé : choisit un souhait au hasard (jamais deux fois le même d’affilée)
+var dernier = -1, de = document.getElementById("hasard"), res = document.getElementById("resultat");
+de.addEventListener("click", function(){
+  var i;
+  do { i = Math.floor(Math.random() * lignes.length); } while (i === dernier && lignes.length > 1);
+  dernier = i;
+  de.classList.remove("roule"); void de.offsetWidth; de.classList.add("roule");
+  lignes.forEach(function(l){ l.classList.remove("choisi"); });
+  var l = lignes[i];
+  l.classList.add("vu");
+  res.textContent = WISHLIST[i].nom;
+  l.scrollIntoView({ behavior: "smooth", block: "center" });
+  l.classList.add("choisi");
+  setTimeout(function(){ l.classList.remove("choisi"); }, 3000);
+});
+</script>
 </body>
 </html>
